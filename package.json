@@ -1,0 +1,14 @@
+{
+  "name": "qianyuan-zenn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zenn articles and books source",
+  "scripts": {
+    "preview": "zenn preview",
+    "new:article": "zenn new:article",
+    "new:book": "zenn new:book"
+  },
+  "devDependencies": {
+    "zenn-cli": "^0.1.158"
+  }
+}

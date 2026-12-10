@@ -30,3 +30,5 @@ published: false    # true にすると公開
 ## デプロイ
 
 Zenn ダッシュボード → Deploys でこのリポジトリを連携。`published: true` の記事のみ公開される。
+
+<!-- deploy trigger 2026-12-10T09:1x -->
